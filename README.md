@@ -1,29 +1,12 @@
 # Fitnes
 
-Spletni projekt na temo fitnesa, pripravljen z uporabo HTML in CSS s podporo umetne inteligence (AI). Projekt je zapakiran v arhivu `fitnes.zip` in obsega glavno stran ter ločeno slogovno predlogo.
+Moj prvi spletni projekt v HTML in CSS, ustvarjen s pomočjo AI. Pri ustvarjanju in prilagajanju strani sem res užival.
 
-## Pregled projekta
+## O projektu
 
-Projekt vsebuje osnovne datoteke za prikaz in oblikovanje spletne strani:
+Projekt vključuje glavno stran `indeks.html` in slogovno datoteko `style.css` znotraj mape `fitnes`[cite: 2].
 
-- `fitnes/indeks.html` – glavna HTML stran projekta
-- `fitnes/style.css` – CSS slogovna datoteka za oblikovanje videza in postavitve
+## Zagon
 
-## Uporabljene tehnologije
-
-- **HTML** za strukturo in vsebino strani
-- **CSS** za oblikovanje in postavitev elementov
-- **AI asistenca** pri snovanju in prilagajanju kode
-
-## Zagon in ogled
-
-1. Razpakiraj `fitnes.zip` na svoj računalnik (tako da ohraniš mapo `fitnes/`).
-2. Odpri `fitnes/indeks.html` v spletnem brskalniku.
-
-## Struktura projekta
-
-```text
-fitnes.zip
-└── fitnes/
-    ├── indeks.html
-    └── style.css
+1. Razpakiraj `fitnes.zip`.
+2. Odpri `fitnes/indeks.html` v brskalniku[cite: 2].
