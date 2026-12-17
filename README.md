@@ -1,4 +1,4 @@
-# Fitnes
+# Moj prvi GitHub projekt
 
 Moj prvi spletni projekt v HTML in CSS, ustvarjen s pomočjo AI. Pri ustvarjanju in prilagajanju strani sem res užival.
 
