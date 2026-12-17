@@ -10,3 +10,4 @@ Projekt vključuje glavno stran `indeks.html` in slogovno datoteko `style.css` z
 
 1. Razpakiraj `fitnes.zip`.
 2. Odpri `fitnes/indeks.html` v brskalniku[cite: 2].
+https://canva.link/i6xbxqup3f38lm1
